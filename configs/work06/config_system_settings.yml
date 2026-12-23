@@ -36,7 +36,7 @@ JobStarSettings:
     CleanStackExecutable: '"/lustre1/emsystem/apps/pyenv/versions/anaconda3-5.3.1/envs/cspa/bin/python /lustre1/emsystem/apps/cryoem_tools/src/spa/relion/class3d_stack_filter.py"'
 - AlgoType: algo_type_external_deepmasc_contour
   Settings:
-    DeepmascContourExecutable: '"/lustre1/emsystem/apps/pyenv/versions/anaconda3-5.3.1/envs/deepmasc/bin/python /lustre1/emsystem/apps/DeepMASC_2026/DeepMASC/contour.py"'
+    DeepmascContourExecutable: '"/lustre1/emsystem/apps/pyenv/versions/anaconda3-5.3.1/envs/deepmasc/bin/python /lustre1/emsystem/apps/DeepMASC_2026/DeepMASC/gtf_relion4_run_autocontour.py"'
 - AlgoType: algo_type_external_deepmasc_optimal_edge
   Settings:
-    DeepmascOptimalEdgeExecutable: '"/lustre1/emsystem/apps/pyenv/versions/anaconda3-5.3.1/envs/deepmasc/bin/python /lustre1/emsystem/apps/DeepMASC_2026/DeepMASC/optimal_soft_edge_relion.py"'
+    DeepmascOptimalEdgeExecutable: '"/lustre1/emsystem/apps/pyenv/versions/anaconda3-5.3.1/envs/deepmasc/bin/python /lustre1/emsystem/apps/DeepMASC_2026/DeepMASC/gtf_relion4_run_optimal_soft_edge.py"'
