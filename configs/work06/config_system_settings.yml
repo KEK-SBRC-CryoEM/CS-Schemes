@@ -1,0 +1,42 @@
+### Do not change ###
+NonEditableAlertDisplay: False
+JobStarSettings: 
+- AlgoType: algo_type_motioncorr_own
+  Settings:
+    MOTIONCOR2Executable: 'JSE_DISABLED_SYSTEM'
+- AlgoType: algo_type_motioncorr_mocor2
+  Settings:
+    MOTIONCOR2Executable: '/lustre1/emsystem/apps/MotionCor2/MotionCor2_1.4.7_Cuda115_12-09-2021'
+- AlgoType: algo_type_ctffind_ctff4
+  Settings:
+    GctfExecutable: 'JSE_DISABLED_SYSTEM'
+    CTFFIND4Executable: '/lustre1/emsystem/apps/ctffind-4.1.14/ctffind'
+- AlgoType: algo_type_ctffind_gctf
+  Settings:
+    GctfExecutable: '/lustre1/emsystem/apps/GCTF_Gautomatch_Cu10.1/GCTF_v1.18_sm30-75_cu10.1'
+    CTFFIND4Executable: 'JSE_DISABLED_SYSTEM'
+- AlgoType: algo_type_localres_resmap
+  Settings:
+    ResMapExecutable:  '/lustre1/emsystem/apps/ResMap/ResMap-1.1.4-linux64'
+- AlgoType: algo_type_localres_own
+  Settings:
+    ResMapExecutable:  'JSE_DISABLED_SYSTEM'
+- AlgoType: algo_type_external_cryolo
+  Settings:
+    CrYOLOExecutable: '/lustre1/emsystem/apps/crYOLO/gtf_relion4_run_cryolo_system.sh'
+    CrYOLORepo: '/lustre1/emsystem/apps/crYOLO'
+- AlgoType: algo_type_external_select3d
+  Settings:
+    SelectClass3DExecutable: '"/lustre1/emsystem/apps/pyenv/versions/anaconda3-5.3.1/envs/topaz/bin/python /lustre1/home/senda-em/emdata_senda-em/jair/2026/dev/class3d/e10250/my/select_class3d/gtf_relion4_run_select_class3d.py"'
+- AlgoType: algo_type_external_class3d_continue
+  Settings:
+    Class3DContinueExecutable: '"/lustre1/emsystem/apps/pyenv/versions/anaconda3-5.3.1/envs/cspa/bin/python /lustre1/emsystem/apps/cryoem_tools/src/spa/relion/class3d_continue.py"'
+- AlgoType: algo_type_external_clean_stack
+  Settings:
+    CleanStackExecutable: '"/lustre1/emsystem/apps/pyenv/versions/anaconda3-5.3.1/envs/cspa/bin/python /lustre1/emsystem/apps/cryoem_tools/src/spa/relion/class3d_stack_filter.py"'
+- AlgoType: algo_type_external_deepmasc_contour
+  Settings:
+    DeepmascContourExecutable: '"/lustre1/emsystem/apps/pyenv/versions/anaconda3-5.3.1/envs/deepmasc/bin/python /lustre1/emsystem/apps/DeepMASC_2026/DeepMASC/contour.py"'
+- AlgoType: algo_type_external_deepmasc_optimal_edge
+  Settings:
+    DeepmascOptimalEdgeExecutable: '"/lustre1/emsystem/apps/pyenv/versions/anaconda3-5.3.1/envs/deepmasc/bin/python /lustre1/emsystem/apps/DeepMASC_2026/DeepMASC/optimal_soft_edge_relion.py"'
