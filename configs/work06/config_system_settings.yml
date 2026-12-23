@@ -27,7 +27,7 @@ JobStarSettings:
     CrYOLORepo: '/lustre1/emsystem/apps/crYOLO'
 - AlgoType: algo_type_external_select3d
   Settings:
-    SelectClass3DExecutable: '"/lustre1/emsystem/apps/pyenv/versions/anaconda3-5.3.1/envs/topaz/bin/python /lustre1/home/senda-em/emdata_senda-em/jair/2026/dev/class3d/e10250/my/select_class3d/gtf_relion4_run_select_class3d.py"'
+    SelectClass3DExecutable: '"/lustre1/emsystem/apps/pyenv/versions/anaconda3-5.3.1/envs/topaz/bin/python /lustre1/emsystem/apps/SelectClass3D/gtf_relion4_run_select_class3d.py"'
 - AlgoType: algo_type_external_class3d_continue
   Settings:
     Class3DContinueExecutable: '"/lustre1/emsystem/apps/pyenv/versions/anaconda3-5.3.1/envs/cspa/bin/python /lustre1/emsystem/apps/cryoem_tools/src/spa/relion/class3d_continue.py"'
