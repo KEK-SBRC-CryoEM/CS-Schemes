@@ -1,0 +1,14 @@
+  EM_movie_files: Inputs/Micrographs/18jan22b/*.mrc
+  EM_mtf_file: '""'
+  EM_mics_apix: 0.5585
+  EM_kV: 200
+  EM_Cs: 2.7
+  EM_first_frame_for_sum: 0
+  EM_dose_per_frame: 1.57
+  EM_motioncorr_bfactor: 100
+  EM_motioncorr_patch_x: 5
+  EM_motioncorr_patch_y: 5
+  EM_motioncorr_gain_rot: '"No rotation (0)"'
+  EM_motioncorr_gain_flip: '"Flip upside down (1)"'
+  EM_ctffind_fit_res_min: 40
+  EM_ctffind_fit_res_max: 2
