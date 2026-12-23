@@ -1,0 +1,30 @@
+Settings:
+#Common (shared with other schemes, not renamed)
+  SS_comm_optimal_pmd: 100            # C60020 Class3D, C60040 Refine3D: particle diameter (spherical mask)
+  SS_comm_lbin_angpix: 1.3404         # C60043 PostProcess: pixel size
+#Common Advanced
+  SS_comm_lbin_nr_pool: 30            # C60010 InitialModel, C60020 Class3D, C60040 Refine3D
+  SS_comm_lbin_do_preread_images: 0   # C60010 InitialModel, C60020 Class3D, C60040 Refine3D
+#Shared with 050_GTF_AbInitReconst3D (same key as 050's InitialModel, not renamed)
+  GTF_lbin_abinit3d_pmd: 100           # C60010 InitialModel: particle diameter (spherical mask)
+#C60_Garbage_Cleaner
+  CSS_gclean_iteration_max: 2                   # 1 = a single pass, no filter
+  CSS_gclean_inimodel_nr_classes: 4             # C60010 InitialModel: k; C60020 Class3D
+  CSS_gclean_inimodel_sym_name: C1              # C60010 InitialModel
+  CSS_gclean_class3d_sym_name: C1               # C60020 Class3D
+  CSS_gclean_class3d_lpf: 30                    # C60020 Class3D: initial low-pass filter (A)
+  CSS_gclean_refine3d_sym_name: C1              # C60040 Refine3D
+  CSS_gclean_refine3d_use_mask3d: 0             # C60040 Refine3D: 1 = DeepMASC mask of the best class map (runs C60031 and C60032 first), 0 = spherical mask
+  CSS_gclean_refine3d_mask3d_edge: 5            # C60032 MaskCreate: width of the soft edge (pixels); used only with use_mask3d 1
+  CSS_gclean_postproc_use_aggressive_mask: 0    # C60043 PostProcess: 1 = DeepMASC's aggressive mask, 0 = its conservative mask (C60041 generates both)
+  CSS_gclean_postproc_adhoc_lpf: 9.0            # C60043 PostProcess: low-pass filter (A); FSC weighting is skipped
+#C60_Garbage_Cleaner Advanced
+  CSS_gclean_wait_prev_proc: 1                  # scheme start: wait for 050
+  CSS_gclean_prev_proc_exited: Schemes/050_GTF_AbInitReconst3D/RELION_JOB_EXIT_SUCCESS
+  CSS_gclean_inimodel_parts_star: Schemes/050_GTF_AbInitReconst3D/050050_Select_abinit3d_parts/particles.star   # C60010 InitialModel, pass 1 (B)
+  CSS_gclean_class3d_parts_star: Schemes/030_GTF_Create_Stack/030060_Select_rm_bars_xy/particles.star           # C60020 Class3D, pass 1 (A)
+  CSS_gclean_inimodel_do_run_C1: 1              # C60010 InitialModel
+  CSS_gclean_class3d_do_fast_subsets: 1         # C60020 Class3D
+  CSS_gclean_class3d_n_iter: 3                  # Class3D number of continues
+  CSS_gclean_class3d_iter_steps: 25             # C60020, C60021: Class3D number of iterations per continue
+  CSS_gclean_class3d_offset_factor: 4           # offset range 5 px x factor, step 1 px x factor; C60020 uses the factor, C60021's continue k the factor / 2^k; rounded, never below 1: 20/4, 10/2, 5/1
