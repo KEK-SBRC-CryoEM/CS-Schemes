@@ -1,3 +1,4 @@
+Settings:
   EM_movie_files: Inputs/Micrographs/18jan22b/*.mrc
   EM_mtf_file: '""'
   EM_mics_apix: 0.5585
